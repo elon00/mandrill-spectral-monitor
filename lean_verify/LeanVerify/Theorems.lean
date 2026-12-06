@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms mandrill_spectral_monitor_reentrancy_blocked
+#print axioms mandrill_spectral_monitor_underpaid_rejected
+#print axioms mandrill_spectral_monitor_zero_owner_rejected
+#print axioms mandrill_spectral_monitor_mint_preserves_cap
+#print axioms mandrill_spectral_monitor_mint_conserves_supply_diff
+end LeanVerify
